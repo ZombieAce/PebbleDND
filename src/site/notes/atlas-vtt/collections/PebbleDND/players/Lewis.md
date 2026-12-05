@@ -6,4 +6,7 @@
 ```
 # Inventory
 <span style="color:rgb(236, 216, 116)">Ahn</span>: 10
-- Quebec Collector
+- 1x Quebec Collector
+- Reggie's Note
+- 1x Fixer Saw
+- 1x Fixer Mace

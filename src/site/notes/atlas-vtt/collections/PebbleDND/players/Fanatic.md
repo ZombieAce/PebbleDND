@@ -9,3 +9,6 @@
 - 1x Stomach Stew
 - 1x Rat's Knife
 - 1x Stomach
+- 6x Plates
+- 1x Mug
+- 1x Fixer Mace
