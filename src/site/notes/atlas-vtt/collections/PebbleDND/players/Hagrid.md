@@ -7,3 +7,5 @@
 # Inventory
 <span style="color:rgb(236, 216, 116)">Ahn</span>: 30
 - 1x Intestines
+- 1x Fixer Saw
+- 1x Doug Dimmahat

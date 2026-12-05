@@ -10,5 +10,5 @@
 - 3x [[TTRPG/Campaigns/PebbleDND/Information/Items#Master Class Human Meal\|Master Class Human Meal]]
 - 1x [[TTRPG/Campaigns/PebbleDND/Information/Weaponry#Chef's Knife\|Chef's Knife]]
 - 2x [[TTRPG/Campaigns/PebbleDND/Information/Weaponry#Rat's Knife\|Rat's Knife]]
-- Mysterious Granite
+- Quikoxl Rock
 - 1x Fixer Spear
