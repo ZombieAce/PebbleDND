@@ -49,17 +49,17 @@ There are 3 main damage types:
 - Blunt
 
 At the DM's discression, if the circumstances are right, it may be possible to deal **true damage** which deals direct unmodified damage, bypassing resistances. This may rarely occur upon:
-- Rolling a nat20
+- Rolling a **nat20**
 - Using special equipment
 - Other valid cases as deemed by the DM
 
 There are also special damage types such as fire or bleed (ref. [[TTRPG/Campaigns/PebbleDND/Information/Status Effects\|Status Effects]])
 ### Resistances
-Resistances modify the incoming damage based on it's type. Some races even have natural resistances or vulnerabilities to certain damage types.
+Resistances modify the **Armor Class** of the target based on it's type. Some races even have natural resistances or vulnerabilities to certain damage types.
 
 The resistances are as follows:
-- Resistant -> Roll with disadvantage
-- Vulnerable -> Roll with advantage
-- Immune -> Nullify incoming damage
+- **Resistant** -> AC +5
+- **Vulnerable** -> AC -5
+- **Immune** -> Nullify incoming damage
 
 Resistances can also be attained by wearing specific equipment or using skills that modify these stats.

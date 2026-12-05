@@ -31,6 +31,16 @@
 - [[TTRPG/Campaigns/PebbleDND/Information/Actions#Give me that!\|Give me that!]]
 - [[TTRPG/Campaigns/PebbleDND/Information/Actions#Mine! Mine!\|Mine! Mine!]]
 - [[TTRPG/Campaigns/PebbleDND/Information/Gear#Looter Bag\|Looter Bag]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Armor#Quebec Scavanger\|Quebec Scavanger]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Armor#Quebec Collector\|Quebec Collector]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Weaponry#Quebec Stiletto\|Quebec Stiletto]]
+### Book of Minor League Office
+- [[TTRPG/Campaigns/PebbleDND/Information/Actions#Homerun\|Homerun]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Actions#Touch Base\|Touch Base]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Gear#Worn Out Baseball\|Worn Out Baseball]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Armor#Minor League Outfit\|Minor League Outfit]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Armor#Minor League Captain Outfit\|Minor League Captain Outfit]]
+- [[TTRPG/Campaigns/PebbleDND/Information/Weaponry#Minor League Bat\|Minor League Bat]]
 # <span style="color:rgb(236, 216, 116)">Urban Legend</span>
 ## Book of Stray Dogs
 - [[TTRPG/Campaigns/PebbleDND/Information/Actions#Brawl\|Brawl]]

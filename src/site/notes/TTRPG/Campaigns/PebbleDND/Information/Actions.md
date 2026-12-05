@@ -37,6 +37,8 @@
 #### Mine! Mine!
 > Dex DC13 | 2d4 pierce | 1 disarmed
 > > 5 Charges
+#### Homerun
+> Str DC12 | 1d12+2 blunt
 #### Brawl
 > Str DC13 | 2d6 blunt | 1 bind
 #### Crush
@@ -68,6 +70,8 @@
 #### Give me that!
 > Dex DC11 | 1 disarmed
 > > 3 Charges
+#### Touch Base
+> Dex DC12 | Buff all allies' blunt dmg +1 for 2 turns
 ### <span style="color:rgb(196, 155, 238)">Magical</span>
 # <span style="color:rgb(236, 216, 116)">Unique</span>
 ### <span style="color:rgb(232, 141, 141)">Physical</span>
