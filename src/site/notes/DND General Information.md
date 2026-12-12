@@ -26,7 +26,7 @@ As for the stats, at level 1 you get to assign your 2 proficiency bonus points i
 - Animal Handling (Wis)
 - Arcana (Int)
 - Athletics (Str)
-- Cooking (Wis)
+- <span style="color:rgb(196, 155, 238)">Cooking</span> (Wis)
 - Deception (Cha)
 - History (Int)
 - Insight (Wis)
@@ -53,7 +53,7 @@ At the DM's discression, if the circumstances are right, it may be possible to d
 - Using special equipment
 - Other valid cases as deemed by the DM
 
-There are also special damage types such as fire or bleed (ref. [[TTRPG/Campaigns/PebbleDND/Information/Status Effects\|Status Effects]])
+There are also special damage types such as fire or bleed (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Status Effects\|Status Effects]])
 ### Resistances
 Resistances modify the **Armor Class** of the target based on it's type. Some races even have natural resistances or vulnerabilities to certain damage types.
 
