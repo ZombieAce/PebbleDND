@@ -20,7 +20,11 @@ The entire world is set in an environment resembling Project Moon's **[[atlas-vt
 - [[atlas-vtt/collections/PebbleDND/players/Hagrid\|Hagrid]]
 ## Useful Info
 - [[atlas-vtt/campaigns/PebbleDND/Information/Books\|Books]]
+- [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry\|Weaponry]]
+- [[atlas-vtt/campaigns/PebbleDND/Information/Armor\|Armor]]
+- [[atlas-vtt/campaigns/PebbleDND/Information/Gear\|Gear]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Items\|Items]]
+- [[atlas-vtt/campaigns/PebbleDND/Information/Status Effects\|Status Effects]]
 - [[DND General Information\|DND General Information]]
 - [[atlas-vtt/campaigns/PebbleDND/Sessions/Sessions\|Sessions]]
 ## Notes
