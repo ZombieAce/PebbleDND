@@ -13,7 +13,7 @@ Weapons can come in various different forms, each one with their own properties 
 #### Rat's Knife
 > **Value**: 5 Ahn
 > 1d6 slash
-#### Scrap Chainsaw
+#### Scrap Chainsword
 > **Value**: 35 Ahn
 > 1d10 slash
 #### Scrap Sword

@@ -12,8 +12,8 @@
 - [[atlas-vtt/campaigns/PebbleDND/Information/Actions#Y-You Only Live Once!\|Y-You Only Live Once!]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Actions#C-Chop It Off!\|C-Chop It Off!]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Actions#E-Endure!\|E-Endure!]]
-- [[atlas-vtt/campaigns/PebbleDND/Information/Armor#Poorly Augmented Armor\|Poorly Augmented Armor]]
-- [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry#Scrap Chainsaw\|Scrap Chainsaw]]
+- [[atlas-vtt/campaigns/PebbleDND/Information/Armor#Brotherhood of Iron Armor\|Brotherhood of Iron Armor]]
+- [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry#Scrap Chainsword\|Scrap Chainsword]]
 # Urban Myth
 ## Book of a Backstreet Chef
 - [[atlas-vtt/campaigns/PebbleDND/Information/Actions#Keep it Fresh\|Keep it Fresh]]
@@ -41,7 +41,7 @@
 - [[atlas-vtt/campaigns/PebbleDND/Information/Armor#Minor League Outfit\|Minor League Outfit]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Armor#Minor League Captain Outfit\|Minor League Captain Outfit]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry#Minor League Bat\|Minor League Bat]]
-# <span style="color:rgb(236, 216, 116)">Urban Legend</span>
+# Urban Legend
 ## Book of Stray Dogs
 - [[atlas-vtt/campaigns/PebbleDND/Information/Actions#Brawl\|Brawl]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Actions#Crush\|Crush]]
@@ -59,4 +59,4 @@
 - [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry#W. Corp Gauntlets\|W. Corp Gauntlets]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Gear#W. Corp Hat\|W. Corp Hat]]
 # Urban Nightmare
-# <span style="color:rgb(236, 216, 116)">Star of the City</span> 
+# Star of the City
