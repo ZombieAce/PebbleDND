@@ -50,37 +50,6 @@ Born from pure bloodthirst, they hide from society and strike from the shadows o
 - None
 ### Condition Immunities
 - None
-# Arbiter
-Hailing from [[The Head\|The Head]], arbiters are loyal, born to execute The Head's orders no matter what. Although... There has been one instance recently in which an arbiter would go against the system.
-### Passives
-- **Imperfect Genetics** -> -3 HP & +1 AP
-- **Arbiter Swagger** -> Start with [[atlas-vtt/campaigns/PebbleDND/Information/Armor#Arbiter Cloak\|Arbiter Cloak]]
-### Unique Skills
-- **Degraded Strike** -> `Wis DC11` | 1d8 true | Inflict 1 **Fairy**
-- [LVL 4] **Degrading Lock** -> `Wis DC14` | Disable an enemy's turn once per encounter
-### Damage Vulnerabilities
-- None
-### Damage Resistances
-- None
-### Damage Immunities
-- None
-### Condition Immunities
-- Charmed
-# Executioner
-Tireless puppet of [[The Head\|The Head]], forever following orders to eliminate any taboo breakers or specific targets given to them.
-### Passives
-- **Clawed Arm** -> Your arm is replaced with a mechanical clawed arm
-- **Major Workshop Level Implant** -> +1 all stats (except Cha) | -2 Cha
-### Unique Skills
-- **Claw Extraction** -> `Str DC8` | 2d6 pierce | 1 bleed
-### Damage Vulnerabilities
-- None
-### Damage Resistances
-- None
-### Damage Immunities
-- None
-### Condition Immunities
-- Charmed
 # God
 Not much is known about this race, but one thing is clear: Despite what their name suggests, they are no gods.
 ### Passives
@@ -132,6 +101,26 @@ Born as a result of interacting with [[atlas-vtt/campaigns/PebbleDND/Information
 - Fire
 ### Damage Resistances
 - Water
+### Damage Immunities
+- None
+### Condition Immunities
+- None
+# Turtle
+Unique specimens born with a carapace and rough green skin. They have extended lifespans
+### Passives
+- Con +3 (During setup)
+- On blunt attacks, add an additional hit die (DC14)
+### Unique Skills
+- Afterimaging Swing -> `Dex DC12` | Based on your **Dex**, increase how many afterimages you can perform, each dealing 1d6 blunt damage
+	-> Dex 1-5 -> 1 afterimage (1d6)
+	-> Dex 6-10 -> 2 afterimages (2d6)
+	-> Dex 11-15 -> 3 afterimages (3d6)
+	-> Dex 16-20 -> 4 afterimages (4d6)
+### Damage Vulnerabilities
+- Pierce
+- Fire
+### Damage Resistances
+- Blunt
 ### Damage Immunities
 - None
 ### Condition Immunities
