@@ -51,11 +51,11 @@ Armor determines the overall Armor Class of a person and some even boost certain
 > > If using a full **Dimmadon** set, deal +1 damage to **Evil** alignments
 #### Gyeong-Mi's Outfit
 > **Value**: 250 Ahn
-> AC10 | Str +2 & Con +2
+> AC12 | Str +2 & Con +2
 ## Workshop
 #### W. Corp Battle Suit
 > **Value**: 150 Ahn
-> AC13 | Gain 1 charge at turn start
+> AC13 | Gain 1 **charge** at turn start
 #### Arbiter Cloak
 > **Value**: **Priceless**
 > AC14 | Int +2
@@ -77,15 +77,15 @@ Armor determines the overall Armor Class of a person and some even boost certain
 ![teth.webp](/img/user/Assets/teth.webp)
 #### EGO Suit: Lantern
 > AC14 | Slash Vul | Blunt Res
-> If hit while having aggro, heal 3 HP and gain 1 protection
+> If hit while having aggro, heal 3 HP and gain 1 **protection**
 #### EGO Suit: Fourth Match Flame
 > AC14 | Pierce Vul | Slash Res
-> If taken damage from burn, apply 1 additional burn with actions
+> If taken damage from **burn**, apply 1 additional **burn** with actions
 
 ![he.webp](/img/user/Assets/he.webp)
 #### EGO Suit: Logging
 > AC16 | Pierce Vul | Slash & Blunt Res
-> Heal 5HP per kill
+> Heal 5 HP per kill
 #### EGO Suit: Bear Paws
 > AC15 | Slash Res
 > If attacked more than once in a row by the same unit, reflect half the damage on that attack
@@ -93,10 +93,10 @@ Armor determines the overall Armor Class of a person and some even boost certain
 ![waw.webp](/img/user/Assets/waw.webp)
 #### EGO Suit: Moonlight
 > AC17 | Pierce Res
-> Gain 1 Protection at turn start
+> Gain 1 **Protection** at turn start
 #### EGO Suit: Hornet
 > AC16 | Pierce Res
-> If attacking an enemy with burn, apply 1 additional hit die
+> If attacking an enemy with **burn**, apply 1 additional hit die
 
 ![aleph.webp](/img/user/Assets/aleph.webp)
 #### EGO Suit: Mimicry
@@ -104,4 +104,4 @@ Armor determines the overall Armor Class of a person and some even boost certain
 > Heal 2 HP every turn
 #### EGO Suit: Smile
 > AC18 | Blunt & Pierce Res
-> Every enemy killed gives protection (max 3)
+> Every enemy killed gives permanent **protection** for the encounter (max 3)
