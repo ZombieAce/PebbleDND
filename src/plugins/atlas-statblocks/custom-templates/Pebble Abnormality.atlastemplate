@@ -1,0 +1,90 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "pebble-abnormality-dknld0",
+  "derivedFrom": {
+    "templateId": "pebble-npc-copy-yqxmxg"
+  },
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "type",
+      "label": "Threat Class",
+      "type": "choice",
+      "options": [
+        "ZAYIN",
+        "TETH",
+        "HE",
+        "WAW",
+        "ALEPH"
+      ]
+    },
+    {
+      "key": "appearance",
+      "label": "Appearance",
+      "type": "text"
+    },
+    {
+      "key": "ac",
+      "label": "Armor",
+      "type": "number",
+      "meaning": "armor"
+    },
+    {
+      "key": "hp",
+      "label": "Hit Points",
+      "type": "number",
+      "meaning": "hit-points"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "markdown"
+    },
+    {
+      "key": "properties",
+      "label": "Properties",
+      "type": "markdown"
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "type": "rating",
+      "meaning": "rating"
+    }
+  ],
+  "header": {
+    "hidden": [
+      "level",
+      "hp",
+      "description"
+    ]
+  },
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "gnappear",
+        "type": "stat",
+        "field": "appearance",
+        "look": "run-in"
+      },
+      {
+        "id": "1jk3m9t9",
+        "type": "text",
+        "field": "properties",
+        "heading": "Properties"
+      }
+    ]
+  }
+}

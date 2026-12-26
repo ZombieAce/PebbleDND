@@ -1,0 +1,111 @@
+{
+  "format": "atlas-statblock-template",
+  "version": 1,
+  "id": "pebble-npc-w4wkr1",
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+    },
+    {
+      "key": "image",
+      "label": "Portrait",
+      "type": "image"
+    },
+    {
+      "key": "type",
+      "label": "Title",
+      "type": "text"
+    },
+    {
+      "key": "appearance",
+      "label": "Appearance",
+      "type": "text"
+    },
+    {
+      "key": "personality",
+      "label": "Personality",
+      "type": "text"
+    },
+    {
+      "key": "wants",
+      "label": "Wants",
+      "type": "text"
+    },
+    {
+      "key": "ac",
+      "label": "Armor",
+      "type": "number",
+      "meaning": "armor"
+    },
+    {
+      "key": "hp",
+      "label": "Hit Points",
+      "type": "number",
+      "meaning": "hit-points"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "markdown"
+    },
+    {
+      "key": "actions",
+      "label": "Actions",
+      "type": "entries",
+      "prompt": "Add an action"
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "type": "rating",
+      "meaning": "rating"
+    },
+    {
+      "key": "passives",
+      "label": "Passives",
+      "type": "entries"
+    }
+  ],
+  "header": {
+    "hidden": [
+      "description",
+      "level"
+    ]
+  },
+  "layout": {
+    "maxColumns": 2,
+    "columnWidth": 22,
+    "blocks": [
+      {
+        "id": "gnac0000",
+        "type": "stat",
+        "field": "ac",
+        "look": "stacked"
+      },
+      {
+        "id": "t47jl0sa",
+        "type": "divider"
+      },
+      {
+        "id": "gnappear",
+        "type": "stat",
+        "field": "appearance",
+        "look": "run-in"
+      },
+      {
+        "id": "gnperson",
+        "type": "stat",
+        "field": "personality",
+        "look": "run-in"
+      },
+      {
+        "id": "gnwants0",
+        "type": "stat",
+        "field": "wants",
+        "look": "run-in"
+      }
+    ]
+  }
+}

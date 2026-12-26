@@ -132,6 +132,11 @@
           "max": 3
         }
       ]
+    },
+    {
+      "key": "initiative",
+      "label": "Initiative",
+      "type": "number"
     }
   ],
   "header": {
@@ -169,16 +174,24 @@
       },
       {
         "id": "fs000007",
-        "type": "section",
+        "type": "row",
         "whenEmpty": "fold",
         "blocks": [
           {
             "id": "fs000009",
             "type": "stat",
             "field": "ac",
-            "look": "run-in",
+            "look": "stacked",
             "whenEmpty": "fallback",
             "fallback": "0"
+          },
+          {
+            "id": "tmmr0r1h",
+            "type": "stat",
+            "field": "initiative",
+            "look": "stacked",
+            "display": "signed",
+            "whenEmpty": "fold"
           }
         ]
       },
