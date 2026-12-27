@@ -40,6 +40,7 @@
 #### The Grug of Fullness
 > **Value**: *Priceless*
 > Str +2, Cha -3
+> *Cursed relic*, 
 #### The Dimmathorn
 > **Value**: *Priceless*
 > *Uses unknown*; looks like a white shimmering thorn
