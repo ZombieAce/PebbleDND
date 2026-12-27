@@ -105,23 +105,18 @@ Born as a result of interacting with [[atlas-vtt/campaigns/PebbleDND/Information
 - None
 ### Condition Immunities
 - None
-# Turtle
-Unique specimens born with a carapace and rough green skin. They have extended lifespans
+# Skeleton
+Raised from the dead, they actively walk on the line of the city's tabboo, taunting [[The Head\|The Head]] with their existance.
 ### Passives
-- Con +3 (During setup)
-- On blunt attacks, add an additional hit die (DC14)
+- **Swift Bones** - Init +3
 ### Unique Skills
-- Afterimaging Swing -> `Dex DC12` | Based on your **Dex**, increase how many afterimages you can perform, each dealing 1d6 blunt damage
-	-> Dex 1-5 -> 1 afterimage (1d6)
-	-> Dex 6-10 -> 2 afterimages (2d6)
-	-> Dex 11-15 -> 3 afterimages (3d6)
-	-> Dex 16-20 -> 4 afterimages (4d6)
+- **Play Dead** - Can pretend to be a corpse to avoid contact
+- [LVL 4+] **Bone Throw** - Can rip off a bone to throw at the enemy which regrows after a short rest (The thrown bone can be remotely controlled)
 ### Damage Vulnerabilities
-- Pierce
-- Fire
-### Damage Resistances
 - Blunt
+### Damage Resistances
+- None
 ### Damage Immunities
 - None
 ### Condition Immunities
-- None
+- Bleed

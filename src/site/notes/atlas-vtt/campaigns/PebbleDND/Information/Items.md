@@ -37,6 +37,9 @@
 #### Golden Bough
 > **Value**: *Priceless*
 > Unlocks your true self (Provides an **EGO** fitting of your character)
+#### The Grug of Fullness
+> **Value**: *Priceless*
+> Str +2, Cha -3
 #### The Dimmathorn
 > **Value**: *Priceless*
 > *Uses unknown*; looks like a white shimmering thorn

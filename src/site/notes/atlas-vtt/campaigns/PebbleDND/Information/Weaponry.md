@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/atlas-vtt/campaigns/pebble-dnd/information/weaponry/","dgPassFrontmatter":true,"dg-note-properties":{}}
 ---
 
-# Overview
+\# Overview
 Weapons can come in various different forms, each one with their own properties that make them either helpful or crippling in certain combat encounters. Knowing which weapons to use when are key to survival.
 ### Properties
 - **Damage** -> Decided by a certain amount of dice rolls. Can be **slash**, **blunt** or **pierce**.
@@ -39,6 +39,9 @@ Weapons can come in various different forms, each one with their own properties 
 #### Fixer Mace
 > **Value**: 25 Ahn
 > 1d8 blunt
+#### Rusty Cutlass
+> **Value**: 5 Ahn
+> 1d6 slash + 1 **bleed**
 ## Workshop
 #### W. Corp Sword
 > **Value**: 100 Ahn

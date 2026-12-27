@@ -1,0 +1,8 @@
+---
+{"statblock":true,"atlas-template":"pebble-player-z18032","name":"Captain Gemeye","size":"Medium","type":"Skeleton","ac":"10","cr":"3","xp":"270","stats":[[13,16,15,15,13,9]],"hp":"24","actions":[{"name":"Play Dead","desc":"Can pretend to be a corpse to avoid contact"}],"damage_vulnerabilities":"blunt","traits":[{"name":"Swift Bones","desc":"Init +3"}],"dg-publish":true,"image":"atlas-vtt/assets/Aiden_1798326011513_nsckp3.webp","resources":[{"name":"Afterimaging Swing","max":3,"used":0,"templateMax":3}],"alignment":"Chaotic Neutral","equipment":[{"name":"Rusty Cutlass","desc":"1d6 slash + 1 **bleed**"},{"name":"The Grug of Fullness","desc":"Str +2, Cha -3"}],"initiative":3,"skillsaves":[{"History":2},{"Investigation":2}],"condition_immunities":"bleed","permalink":"/atlas-vtt/collections/pebble-dnd/players/captain-gemeye/","dgPassFrontmatter":true,"dg-note-properties":{"statblock":true,"atlas-template":"pebble-player-z18032","name":"Captain Gemeye","size":"Medium","type":"Skeleton","ac":"10","cr":"3","xp":"270","stats":[[13,16,15,15,13,9]],"hp":"24","actions":[{"name":"Play Dead","desc":"Can pretend to be a corpse to avoid contact"}],"damage_vulnerabilities":"blunt","traits":[{"name":"Swift Bones","desc":"Init +3"}],"image":"atlas-vtt/assets/Aiden_1798326011513_nsckp3.webp","resources":[{"name":"Afterimaging Swing","max":3,"used":0,"templateMax":3}],"alignment":"Chaotic Neutral","equipment":[{"name":"Rusty Cutlass","desc":"1d6 slash + 1 **bleed**"},{"name":"The Grug of Fullness","desc":"Str +2, Cha -3"}],"initiative":3,"skillsaves":[{"History":2},{"Investigation":2}],"condition_immunities":"bleed"}}
+---
+
+```atlas-statblock
+```
+# Inventory
+<span style="color:rgb(236, 216, 116)">Ahn</span>: 0
