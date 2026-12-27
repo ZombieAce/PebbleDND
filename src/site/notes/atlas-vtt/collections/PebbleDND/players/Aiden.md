@@ -1,8 +1,0 @@
----
-{"statblock":true,"atlas-template":"pebble-player-z18032","name":"Aiden","size":"Medium","type":"Turtle","ac":"10","cr":"3","xp":"270","stats":[[11,12,18,15,13,16]],"hp":"30","actions":[{"name":"Afterimaging Swing","desc":"`Dex DC12` | Based on your **Dex**, increase how many afterimages you can perform, each dealing 1d6 blunt\n- Dex 11-15 -> 3 afterimages (3d6)\n- Dex 16-20 -> 4 afterimages (4d6)"}],"damage_vulnerabilities":"pierce, fire","damage_resistances":"blunt","traits":[{"name":"Heavy Hitting","desc":"On blunt attacks, add an additional hit die (d20, DC14)"},{"name":"Carapace","desc":"Con +3"}],"dg-publish":true,"image":"atlas-vtt/assets/Aiden_1798326011513_nsckp3.gif","resources":[{"name":"Afterimaging Swing","max":3,"used":0,"templateMax":3}],"permalink":"/atlas-vtt/collections/pebble-dnd/players/aiden/","dgPassFrontmatter":true,"dg-note-properties":{"statblock":true,"atlas-template":"pebble-player-z18032","name":"Aiden","size":"Medium","type":"Turtle","ac":"10","cr":"3","xp":"270","stats":[[11,12,18,15,13,16]],"hp":"30","actions":[{"name":"Afterimaging Swing","desc":"`Dex DC12` | Based on your **Dex**, increase how many afterimages you can perform, each dealing 1d6 blunt\n- Dex 11-15 -> 3 afterimages (3d6)\n- Dex 16-20 -> 4 afterimages (4d6)"}],"damage_vulnerabilities":"pierce, fire","damage_resistances":"blunt","traits":[{"name":"Heavy Hitting","desc":"On blunt attacks, add an additional hit die (d20, DC14)"},{"name":"Carapace","desc":"Con +3"}],"image":"atlas-vtt/assets/Aiden_1798326011513_nsckp3.gif","resources":[{"name":"Afterimaging Swing","max":3,"used":0,"templateMax":3}]}}
----
-
-```atlas-statblock
-```
-# Inventory
-<span style="color:rgb(236, 216, 116)">Ahn</span>: 0
