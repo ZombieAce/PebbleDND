@@ -16,8 +16,8 @@ The entire world is set in an environment resembling Project Moon's **[[atlas-vt
 - [[atlas-vtt/collections/PebbleDND/players/Jackie\|Jackie]]
 - [[atlas-vtt/collections/PebbleDND/players/Lewis\|Lewis]]
 - [[atlas-vtt/collections/PebbleDND/players/Fanatic\|Fanatic]]
-- [[atlas-vtt/collections/PebbleDND/players/Kremit\|Kremit]]
-- [[atlas-vtt/collections/PebbleDND/players/Hagrid\|Hagrid]]
+- [[atlas-vtt/collections/PebbleDND/players/Captain Gemeye\|Captain Gemeye]]
+- [[atlas-vtt/collections/PebbleDND/players/Lucas\|Lucas]]
 ## Useful Info
 - [[atlas-vtt/campaigns/PebbleDND/Information/Books\|Books]]
 - [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry\|Weaponry]]
