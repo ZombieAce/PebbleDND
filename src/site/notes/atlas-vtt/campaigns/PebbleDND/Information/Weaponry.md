@@ -64,7 +64,7 @@ Weapons can come in various different forms, each one with their own properties 
 
 ![teth.webp](/img/user/Assets/teth.webp)
 #### EGO Weapon: Lantern
-> Str DC12 | 1d10+2 blunt | Aggro all enemies on hit and heal 2 HP 
+> Str DC12 | 1d10+2 blunt | Aggro all enemies on hit and heal 2 HP
 #### EGO Weapon: Fourth Match Flame
 > Dex DC12 | 1d10+2 pierce | Apply 1 **burn**
 > **Range**: 10m

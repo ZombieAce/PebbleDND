@@ -1,0 +1,8 @@
+---
+{"statblock":true,"atlas-template":"pebble-player-z18032","name":"Karma","image":"atlas-vtt/assets/Karma_1798573939589_jmg901.webp","stats":[[18,16,18,14,14,9]],"cr":"3","xp":270,"size":"Medium","type":"Arbiter","traits":[{"name":"Imperfect Genetics","desc":"-3 HP & +1 AC"},{"name":"Arbiter Swagger","desc":"Start with **Arbiter Cloak**"}],"actions":[{"name":"Degraded Strike","desc":"`Wis DC11` | 1d8 true | Inflict 1 **Fairy**"}],"hp":"27","resources":[{"name":"Degraded Strike","max":3,"used":0,"templateMax":3}],"skillsaves":[{"Athletics":2},{"Acrobatics":2}],"ac":"15","equipment":[{"desc":"AC14 | Int +2","name":"Arbiter's Cloak"}],"dg-publish":true,"permalink":"/atlas-vtt/collections/pebble-dnd/players/karma/","dgPassFrontmatter":true,"dg-note-properties":{"statblock":true,"atlas-template":"pebble-player-z18032","name":"Karma","image":"atlas-vtt/assets/Karma_1798573939589_jmg901.webp","stats":[[18,16,18,14,14,9]],"cr":"3","xp":270,"size":"Medium","type":"Arbiter","traits":[{"name":"Imperfect Genetics","desc":"-3 HP & +1 AC"},{"name":"Arbiter Swagger","desc":"Start with **Arbiter Cloak**"}],"actions":[{"name":"Degraded Strike","desc":"`Wis DC11` | 1d8 true | Inflict 1 **Fairy**"}],"hp":"27","resources":[{"name":"Degraded Strike","max":3,"used":0,"templateMax":3}],"skillsaves":[{"Athletics":2},{"Acrobatics":2}],"ac":"15","equipment":[{"desc":"AC14 | Int +2","name":"Arbiter's Cloak"}]}}
+---
+
+```atlas-statblock
+```
+# Inventory
+<span style="color:rgb(236, 216, 116)">Ahn</span>: 0

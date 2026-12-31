@@ -16,6 +16,9 @@
 #### Low Grade EGO Cache
 > **Value**: *Priceless*
 > Can be openned to obtain a random **ZAYIN** or **TETH** equipment 
+#### Medkit
+> **Value**: 25 Ahn
+> 1d4+12 Heal
 ## <span style="color:rgb(196, 155, 238)">Epic</span>
 #### Uncharged Golden Bough
 > **Value**: 1,000 Ahn

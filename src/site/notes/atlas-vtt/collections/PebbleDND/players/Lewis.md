@@ -5,8 +5,9 @@
 ```atlas-statblock
 ```
 # Inventory
-<span style="color:rgb(236, 216, 116)">Ahn</span>: 10
+<span style="color:rgb(236, 216, 116)">Ahn</span>: 15
 - 1x [[atlas-vtt/campaigns/PebbleDND/Information/Armor#Quebec Collector\|Quebec Collector]]
 - Reggie's Note
 - 1x [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry#Fixer Saw\|Fixer Saw]]
 - 1x [[atlas-vtt/campaigns/PebbleDND/Information/Weaponry#Fixer Mace\|Fixer Mace]]
+- EGO Suit Lantern

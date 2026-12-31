@@ -4,9 +4,6 @@
 
 # <span style="color:rgb(236, 216, 116)">Offensive</span>
 ### <span style="color:rgb(232, 141, 141)">Physical</span>
-#### Focus Strikes
-> **Pages**: 3
-> `Str DC9` | 3d6 pierce
 #### Dirty Blow
 > **Pages**: 5
 > `Str DC5` | 1d8 blunt
@@ -101,33 +98,69 @@
 ### <span style="color:rgb(196, 155, 238)">Magical</span>
 # <span style="color:rgb(236, 216, 116)">Unique</span>
 ### <span style="color:rgb(232, 141, 141)">Physical</span>
-#### Afterimaging Swings
-> Add additional d6 dice to your attack based on Dex stat (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Turtle\|Turtle Race]])
+#### Focus Strikes
+> **Pages**: 3
+> `Str DC9` | 3d6 pierce
+#### Whirlwind
+> **Pages**: 3
+> `Str DC9` | 1d6 slash + 2 **DMG Down**
+#### Evade
+> **Pages**: 3
+> `Dex DC15` | Dodge an incoming attack (non AOE)
 #### Jarona / Jarona Blitz
 > Dash towards the enemy and punch (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Flowerborn\|Flowerborn Race]])
+> > *Jarona*
+> > **Pages**: 5
+> > `Str DC4` | 1d6 blunt
+> 
+> > *Jarona Blitz*
+> > **Pages**: 3
+> > `Str DC9` | 3d6 blunt
+#### Ja-Orange
+> Call upon an orange "*human*" to throw a punch at the target
+> **Pages**: 3
+> `Cha DC9` | 2d10 blunt
 #### Steeled Muscles
-> Deflect incoming damage for 1 turn | 5 turn CD
+> Deflect incoming damage for 1 turn
 #### Field of Fear
 > Inflict 3 bind on every enemy within 25m square radius
 #### Every Last Drop
 > Single Use -> Start 1v1 combat, both parties' HP is set to 100 (bosses will get their own HP)
 > Roll d20's to lower each other's healths until one wins (Bosses will be lowered to half their HP)
 ### <span style="color:rgb(196, 155, 238)">Magical</span>
+#### EGO
+> Under the right circumstances, one's EGO can be materialized for additional buffs
 #### Shin & Mang
 > Bring forth your inner ki in the form of **Shin** (Aura) and **Mang** (Rings) (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Fixer\|Fixer Race]])
-#### Blood Manipulation
-> Can be used to manifest Hardblood weaponry (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Bloodfiend\|Bloodfiend Race]])
-#### EGO
-> Under the right circumstances, one's EGO can be materialized for additional buffs ([[atlas-vtt/campaigns/PebbleDND/Information/Races#Sinner\|Sinners]] start with this skill from the start)
-#### Degrading Lock
-> Disable an enemy's move for one turn (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Arbiter\|Arbiter Race]])
+> **Pages**: 1 [Long Rest]
+> `Wis DC15` | Manifest **Mang** rings for a single action; The amount of **Mang** rings increases with the level of the user (2 at lvl 5, 3 at lvl 10, 4 at lvl 15 and 5 at lvl 20)
+> > **Shin** also activates simultaneously with **Mang** (AC +2 for 3 turns)
+#### Prism Blow
+> **Pages**: 2
+> `Wis DC12` | Cha +10 & Enemies are unable to fight back for 1 turn (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Flowerborn\|Flowerborn Race]])
 #### Degraded Strike
 > **Pages**: 3
 > `Wis DC11` | 1d8 true | Inflict 1 **Fairy** (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Arbiter\|Arbiter Race]])
-#### Play the System / Play Around the System
+#### Degrading Lock
+> **Pages**: 2
+> `Wis DC14` | Disable an enemy's turn once per encounter (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Arbiter\|Arbiter Race]])
+#### Play the System
 > Manipulate the simulation for a random effect (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#God\|God Race]])
-#### Prism Blow
-> Raise Cha stat by 10 and make enemies unable to fight back for 1 turn (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Flowerborn\|Flowerborn Race]])
+> `Wis DC12` (If **nat20** use **Play Around the System** instead) | Roll a d4
+> > 1 -> Rewind an ally (heal 2 HP)
+> > 2 -> Rewind attack (next hit gets an extra attack die)
+> > 3 -> Collapse (Enemy DC +2)
+> > 4 -> Played (Rewind cooldowns)
+> 
+> *Play Around the System*:
+> > 1 -> Revive an ally (20% HP)
+> > 2 -> Replays last team attack (Can't change target)
+> > 3 -> Skip enemy turn
+> > 4 -> Rewind ALL allies' cooldowns
+#### Nailfall
+> Call down a volley of nails to strike from above (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#God\|God Race]])
+> **Pages**: 2
+> `Int DC10` | (d10)d4 pierce
 #### Serum W
 > You can skip an allies turn (they are unhittable during said turn) and their next action is buffed (2x damage)
 #### Serum W Rush
@@ -135,3 +168,9 @@
 #### Claw Extraction
 > **Pages**: 3
 > `Str DC8` | 2d6 pierce | Inflict 1 **bleed**
+#### Blood Manipulation
+> **Pages**: Limited to stored blood
+> `Wis DC8` | Can use stored blood to manifest **Hemoweapons** (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Bloodfiend\|Bloodfiend Race]])
+> > *Cost*: 1 -> Blood Scythe -> 2d6 slash
+> > *Cost*: 1 -> Blood Gauntlets -> 2d6 blunt
+> > *Cost*: 1 -> Blood Rapier -> 2d6 pierce
