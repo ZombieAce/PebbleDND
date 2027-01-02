@@ -55,35 +55,35 @@ Weapons can come in various different forms, each one with their own properties 
 ## EGO
 ![Assets/zayin.webp](/img/user/Assets/zayin.webp)
 #### EGO Weapon: Penitence
-> Wis DC11 | 1d8 blunt | If the enemy is of alignment **Chaotic** or **Evil**, add an extra hit die
+> 1d8 blunt | If the enemy is of alignment **Chaotic** or **Evil**, add an extra hit die
 #### EGO Weapon: Soda
-> Dex DC11 | 1d8 pierce | Heal 1 HP per hit
+> 1d8 pierce | Heal 1 HP per hit
 #### EGO Weapon: Tough
-> Dex DC11 | 1d8 pierce
+> 1d8 pierce
 > **Range**: 10m
 
 ![teth.webp](/img/user/Assets/teth.webp)
 #### EGO Weapon: Lantern
-> Str DC12 | 1d10+2 blunt | Aggro all enemies on hit and heal 2 HP
+> 1d10+2 blunt | Aggro all enemies on hit and heal 2 HP
 #### EGO Weapon: Fourth Match Flame
-> Dex DC12 | 1d10+2 pierce | Apply 1 **burn**
+> 1d10+2 pierce | Apply 1 **burn**
 > **Range**: 10m
 
 ![he.webp](/img/user/Assets/he.webp)
 #### EGO Weapon: Logging
-> Str DC13 | 1d10+4 slash | If enemy is vulnerable to slash, double damage
+> 1d10+4 slash | If enemy is vulnerable to slash, double damage
 #### EGO Weapon: Bear Paws
-> Str DC13 | 1d10+4 blunt | If enemy is vulnerable to blunt, double damage
+> 1d10+4 blunt | If enemy is vulnerable to blunt, double damage
 
 ![waw.webp](/img/user/Assets/waw.webp)
 #### EGO Weapon: Moonlight
-> Wis DC14 | 1d12+6 blunt | After using the weapon, apply protection to nearby allies
+> 1d12+6 blunt | After using the weapon, apply protection to nearby allies
 #### EGO Weapon: Hornet
-> Dex DC14 | 1d12+6 pierce | Apply 2 **burn** per hit
+> 1d12+6 pierce | Apply 2 **burn** per hit
 > **Range**: 20m
 
 ![aleph.webp](/img/user/Assets/aleph.webp)
 #### EGO Weapon: Mimicry
-> Str DC15 | 1d20+10 slash | Heal 2 HP per hit
+> 1d20+10 slash | Heal 2 HP per hit
 #### EGO Weapon: Smile
-> Str DC15 | 1d8+10 blunt | Add an extra hit die for every enemy killed during an encounter (Max 3d8)
+> 1d8+10 blunt | Add an extra hit die for every enemy killed during an encounter (Max 3d8)

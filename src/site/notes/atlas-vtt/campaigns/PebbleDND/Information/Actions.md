@@ -107,6 +107,9 @@
 #### Evade
 > **Pages**: 3
 > `Dex DC15` | Dodge an incoming attack (non AOE)
+#### Dodge & Strike
+> **Pages**: 2 [Long Rest]
+> `No Roll` | Dodge an incoming attack and immediately retaliate with your weapon
 #### Jarona / Jarona Blitz
 > Dash towards the enemy and punch (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Flowerborn\|Flowerborn Race]])
 > > *Jarona*
@@ -133,7 +136,7 @@
 #### Shin & Mang
 > Bring forth your inner ki in the form of **Shin** (Aura) and **Mang** (Rings) (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Fixer\|Fixer Race]])
 > **Pages**: 1 [Long Rest]
-> `Wis DC15` | Manifest **Mang** rings for a single action; The amount of **Mang** rings increases with the level of the user (2 at lvl 5, 3 at lvl 10, 4 at lvl 15 and 5 at lvl 20)
+> `Wis DC15` | Manifest **Mang** rings for a single action; Gain an extra ring for every 5 levels (e.g. lvl 5, 10, 15, 20) (Max. 5 Rings)
 > > **Shin** also activates simultaneously with **Mang** (AC +2 for 3 turns)
 #### Prism Blow
 > **Pages**: 2
@@ -146,6 +149,7 @@
 > `Wis DC14` | Disable an enemy's turn once per encounter (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Arbiter\|Arbiter Race]])
 #### Play the System
 > Manipulate the simulation for a random effect (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#God\|God Race]])
+> **Pages**: 3
 > `Wis DC12` (If **nat20** use **Play Around the System** instead) | Roll a d4
 > > 1 -> Rewind an ally (heal 2 HP)
 > > 2 -> Rewind attack (next hit gets an extra attack die)
@@ -161,13 +165,6 @@
 > Call down a volley of nails to strike from above (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#God\|God Race]])
 > **Pages**: 2
 > `Int DC10` | (d10)d4 pierce
-#### Serum W
-> You can skip an allies turn (they are unhittable during said turn) and their next action is buffed (2x damage)
-#### Serum W Rush
-> 1d20 true damage | Gain an extra d20 for every 5 levels
-#### Claw Extraction
-> **Pages**: 3
-> `Str DC8` | 2d6 pierce | Inflict 1 **bleed**
 #### Blood Manipulation
 > **Pages**: Limited to stored blood
 > `Wis DC8` | Can use stored blood to manifest **Hemoweapons** (ref. [[atlas-vtt/campaigns/PebbleDND/Information/Races#Bloodfiend\|Bloodfiend Race]])
